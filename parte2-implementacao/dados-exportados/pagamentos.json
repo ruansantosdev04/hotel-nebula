@@ -1,0 +1,503 @@
+[
+  {
+    "_id": "PAG-0001",
+    "reserva_id": "RES-0001",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-001",
+    "tipo": "sinal",
+    "valor": 1785,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "4421",
+      "parcelas": 1,
+      "autorizacao": "A1B2C3"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2025-10-02T14:15:00.000Z" }
+  },
+  {
+    "_id": "PAG-0002",
+    "reserva_id": "RES-0001",
+    "hospedagem_id": "HOS-0001",
+    "hospede_id": "HSP-001",
+    "tipo": "saldo",
+    "valor": 5237,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "4421",
+      "parcelas": 3,
+      "autorizacao": "D4E5F6"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2025-12-27T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0003",
+    "reserva_id": "RES-0002",
+    "hospedagem_id": "HOS-0002",
+    "hospede_id": "HSP-002",
+    "tipo": "integral",
+    "valor": 2658,
+    "moeda": "BRL",
+    "metodo": "faturado",
+    "detalhes": {
+      "empresa": "Orion Consultoria",
+      "cnpj": "12.345.678/0001-90",
+      "nota_fiscal": "NF-2026-00012"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-01-30T13:00:00.000Z" },
+    "vencimento": { "$date": "2026-01-30T15:00:00.000Z" },
+    "observacoes": "Faturado para a empresa — pago no vencimento"
+  },
+  {
+    "_id": "PAG-0004",
+    "reserva_id": "RES-0003",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-003",
+    "tipo": "sinal",
+    "valor": 2160,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Amex",
+      "final_cartao": "1009",
+      "parcelas": 1,
+      "moeda_cartao": "USD",
+      "cotacao": 5.42
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2025-12-01T02:05:00.000Z" }
+  },
+  {
+    "_id": "PAG-0005",
+    "reserva_id": "RES-0003",
+    "hospedagem_id": "HOS-0003",
+    "hospede_id": "HSP-003",
+    "tipo": "saldo",
+    "valor": 6870,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Amex",
+      "final_cartao": "1009",
+      "parcelas": 1,
+      "moeda_cartao": "USD",
+      "cotacao": 5.42
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-01-14T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0006",
+    "reserva_id": "RES-0004",
+    "hospedagem_id": "HOS-0004",
+    "hospede_id": "HSP-004",
+    "tipo": "integral",
+    "valor": 720,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260125A1",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-01-25T12:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0007",
+    "reserva_id": "RES-0005",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-005",
+    "tipo": "sinal",
+    "valor": 624,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20251215B7",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2025-12-15T13:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0008",
+    "reserva_id": "RES-0005",
+    "hospedagem_id": "HOS-0005",
+    "hospede_id": "HSP-005",
+    "tipo": "saldo",
+    "valor": 2876,
+    "moeda": "BRL",
+    "metodo": "cartao_debito",
+    "detalhes": {
+      "bandeira": "Elo",
+      "final_cartao": "7730"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-02-17T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0009",
+    "reserva_id": "RES-0006",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-001",
+    "tipo": "sinal",
+    "valor": 312,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260128C2",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "estornado",
+    "data_pagamento": { "$date": "2026-01-28T22:30:00.000Z" },
+    "estorno": {
+      "data": { "$date": "2026-02-10T12:00:00.000Z" },
+      "motivo": "Cancelamento dentro do prazo",
+      "valor": 312
+    }
+  },
+  {
+    "_id": "PAG-0010",
+    "reserva_id": "RES-0007",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-006",
+    "tipo": "sinal",
+    "valor": 504,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260201D9",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-02-01T17:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0011",
+    "reserva_id": "RES-0007",
+    "hospedagem_id": "HOS-0006",
+    "hospede_id": "HSP-006",
+    "tipo": "saldo",
+    "valor": 1616,
+    "moeda": "BRL",
+    "metodo": "dinheiro",
+    "detalhes": {
+      "recebido_por": "PRF-001",
+      "valor_recebido": 1500,
+      "troco": 0
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-03-09T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0012",
+    "reserva_id": "RES-0008",
+    "hospedagem_id": "HOS-0007",
+    "hospede_id": "HSP-007",
+    "tipo": "integral",
+    "valor": 946,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Mastercard",
+      "final_cartao": "5512",
+      "parcelas": 2,
+      "autorizacao": "M55X12"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-04-06T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0013",
+    "reserva_id": "RES-0009",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-003",
+    "tipo": "sinal",
+    "valor": 948,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Amex",
+      "final_cartao": "1009",
+      "parcelas": 1,
+      "moeda_cartao": "USD",
+      "cotacao": 5.42
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-03-02T15:11:00.000Z" }
+  },
+  {
+    "_id": "PAG-0014",
+    "reserva_id": "RES-0009",
+    "hospedagem_id": "HOS-0008",
+    "hospede_id": "HSP-003",
+    "tipo": "saldo",
+    "valor": 2677,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Amex",
+      "final_cartao": "1009",
+      "parcelas": 1,
+      "moeda_cartao": "USD",
+      "cotacao": 5.42
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-04-21T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0015",
+    "reserva_id": "RES-0010",
+    "hospedagem_id": "HOS-0009",
+    "hospede_id": "HSP-008",
+    "tipo": "integral",
+    "valor": 3210,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260426E3",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-04-26T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0016",
+    "reserva_id": "RES-0011",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-002",
+    "tipo": "sinal",
+    "valor": 192,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "0081",
+      "parcelas": 1
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-05-02T14:00:00.000Z" },
+    "observacoes": "No-show: sinal retido conforme política de cancelamento"
+  },
+  {
+    "_id": "PAG-0017",
+    "reserva_id": "RES-0012",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-005",
+    "tipo": "sinal",
+    "valor": 510,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260520F4",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-05-21T01:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0018",
+    "reserva_id": "RES-0012",
+    "hospedagem_id": "HOS-0010",
+    "hospede_id": "HSP-005",
+    "tipo": "saldo",
+    "valor": 2020,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Mastercard",
+      "final_cartao": "9033",
+      "parcelas": 1
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-06-14T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0019",
+    "reserva_id": "RES-0013",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-004",
+    "tipo": "sinal",
+    "valor": 1008,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260511G8",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-05-11T16:30:00.000Z" }
+  },
+  {
+    "_id": "PAG-0020",
+    "reserva_id": "RES-0013",
+    "hospedagem_id": "HOS-0011",
+    "hospede_id": "HSP-004",
+    "tipo": "saldo",
+    "valor": 2290,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260710H1",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-07-10T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0021",
+    "reserva_id": "RES-0014",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-001",
+    "tipo": "sinal",
+    "valor": 1620,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "4421",
+      "parcelas": 1,
+      "autorizacao": "A1B2C3"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-06-01T13:45:00.000Z" }
+  },
+  {
+    "_id": "PAG-0022",
+    "reserva_id": "RES-0014",
+    "hospedagem_id": "HOS-0012",
+    "hospede_id": "HSP-001",
+    "tipo": "saldo",
+    "valor": 4550,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "4421",
+      "parcelas": 6,
+      "autorizacao": "Z9Y8X7"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-07-20T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0023",
+    "reserva_id": "RES-0015",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-006",
+    "tipo": "sinal",
+    "valor": 1176,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260415J2",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-04-15T20:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0024",
+    "reserva_id": "RES-0015",
+    "hospedagem_id": "HOS-0013",
+    "hospede_id": "HSP-006",
+    "tipo": "saldo",
+    "valor": 3480,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "6620",
+      "parcelas": 4
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-07-31T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0025",
+    "reserva_id": "RES-0016",
+    "hospedagem_id": "HOS-0014",
+    "hospede_id": "HSP-009",
+    "tipo": "integral",
+    "valor": 1260,
+    "moeda": "BRL",
+    "metodo": "cartao_debito",
+    "detalhes": {
+      "bandeira": "Visa",
+      "final_cartao": "3345"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-09-07T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0026",
+    "reserva_id": "RES-0017",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-010",
+    "tipo": "sinal",
+    "valor": 711,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20260920K5",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-09-21T01:35:00.000Z" }
+  },
+  {
+    "_id": "PAG-0027",
+    "reserva_id": "RES-0017",
+    "hospedagem_id": "HOS-0015",
+    "hospede_id": "HSP-010",
+    "tipo": "saldo",
+    "valor": 1915,
+    "moeda": "BRL",
+    "metodo": "cartao_credito",
+    "detalhes": {
+      "bandeira": "Mastercard",
+      "final_cartao": "4410",
+      "parcelas": 1
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-10-12T15:00:00.000Z" }
+  },
+  {
+    "_id": "PAG-0028",
+    "reserva_id": "RES-0018",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-003",
+    "tipo": "sinal",
+    "valor": 624,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "txid": "NEB20261120L6",
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "aprovado",
+    "data_pagamento": { "$date": "2026-11-20T11:50:00.000Z" }
+  },
+  {
+    "_id": "PAG-0029",
+    "reserva_id": "RES-0019",
+    "hospedagem_id": null,
+    "hospede_id": "HSP-002",
+    "tipo": "sinal",
+    "valor": 1620,
+    "moeda": "BRL",
+    "metodo": "pix",
+    "detalhes": {
+      "chave_recebedor": "financeiro@hotelnebula.com"
+    },
+    "status": "pendente",
+    "data_pagamento": null,
+    "vencimento": { "$date": "2026-11-28T15:00:00.000Z" },
+    "observacoes": "Aguardando pagamento do sinal"
+  }
+]

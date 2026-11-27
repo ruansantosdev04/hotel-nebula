@@ -1,0 +1,458 @@
+[
+  {
+    "_id": "FBK-0001",
+    "hospedagem_id": "HOS-0001",
+    "reserva_id": "RES-0001",
+    "hospede": {
+      "_id": "HSP-001",
+      "nome": "Marina Albuquerque"
+    },
+    "quarto": {
+      "_id": "QRT-301",
+      "numero": "301"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 4
+    },
+    "nota_geral": 4.8,
+    "comentario": "Natal inesquecível! A ceia no terraço foi impecável e a vista do mar é de tirar o fôlego.",
+    "tags": [
+      "vista",
+      "gastronomia",
+      "atendimento"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2025-12-29T15:00:00.000Z" },
+    "profissionais_elogiados": [
+      "PRF-003"
+    ],
+    "resposta_hotel": {
+      "data": { "$date": "2025-12-30T15:00:00.000Z" },
+      "texto": "Marina, ficamos muito felizes! Esperamos você no próximo Natal.",
+      "respondido_por": "PRF-006"
+    }
+  },
+  {
+    "_id": "FBK-0002",
+    "hospedagem_id": "HOS-0002",
+    "reserva_id": "RES-0002",
+    "hospede": {
+      "_id": "HSP-002",
+      "nome": "Rafael Tavares"
+    },
+    "quarto": {
+      "_id": "QRT-201",
+      "numero": "201"
+    },
+    "notas": {
+      "limpeza": 4,
+      "conforto": 4,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 3
+    },
+    "nota_geral": 4.2,
+    "comentario": "Ótimo para viagem a trabalho. O late checkout salvou meu dia, mas o preço na virada do ano é salgado.",
+    "tags": [
+      "trabalho",
+      "preco"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-01-04T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0003",
+    "hospedagem_id": "HOS-0003",
+    "reserva_id": "RES-0003",
+    "hospede": {
+      "_id": "HSP-003",
+      "nome": "John Whitaker"
+    },
+    "quarto": {
+      "_id": "QRT-401",
+      "numero": "401"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 5
+    },
+    "nota_geral": 5,
+    "comentario": "Amazing suite, the private pool and the boat tour were the highlights. Kaori's massage was superb.",
+    "tags": [
+      "spa",
+      "passeio",
+      "suite"
+    ],
+    "idioma": "en",
+    "canal": "app",
+    "data": { "$date": "2026-01-16T15:00:00.000Z" },
+    "profissionais_elogiados": [
+      "PRF-004",
+      "PRF-005"
+    ]
+  },
+  {
+    "_id": "FBK-0004",
+    "hospedagem_id": "HOS-0004",
+    "reserva_id": "RES-0004",
+    "hospede": {
+      "_id": "HSP-004",
+      "nome": "Camila Nunes"
+    },
+    "quarto": {
+      "_id": "QRT-102",
+      "numero": "102"
+    },
+    "notas": {
+      "limpeza": 4,
+      "conforto": 3,
+      "atendimento": 4,
+      "localizacao": 3,
+      "custo_beneficio": 3
+    },
+    "nota_geral": 3.4,
+    "comentario": "Quarto limpo, mas houve barulho no corredor durante a noite e o colchão era um pouco duro.",
+    "tags": [
+      "barulho",
+      "colchao"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-01-27T12:00:00.000Z" },
+    "resposta_hotel": {
+      "data": { "$date": "2026-01-28T12:00:00.000Z" },
+      "texto": "Camila, agradecemos o retorno. Reforçamos o aviso de silêncio após as 22h.",
+      "respondido_por": "PRF-006"
+    }
+  },
+  {
+    "_id": "FBK-0005",
+    "hospedagem_id": "HOS-0005",
+    "reserva_id": "RES-0005",
+    "hospede": {
+      "_id": "HSP-005",
+      "nome": "Lucas Ferreira"
+    },
+    "quarto": {
+      "_id": "QRT-202",
+      "numero": "202"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 4
+    },
+    "nota_geral": 4.8,
+    "comentario": "Carnaval com muito conforto. A banheira com vista para o mar é maravilhosa.",
+    "tags": [
+      "banheira",
+      "vista",
+      "romantico"
+    ],
+    "idioma": "pt",
+    "canal": "app",
+    "data": { "$date": "2026-02-19T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0006",
+    "hospedagem_id": "HOS-0006",
+    "reserva_id": "RES-0007",
+    "hospede": {
+      "_id": "HSP-006",
+      "nome": "Patrícia Gomes"
+    },
+    "quarto": {
+      "_id": "QRT-203",
+      "numero": "203"
+    },
+    "notas": {
+      "limpeza": 3,
+      "conforto": 2,
+      "atendimento": 3,
+      "localizacao": 4,
+      "custo_beneficio": 2
+    },
+    "nota_geral": 2.8,
+    "comentario": "O chuveiro ficou fraco a noite inteira e só foi resolvido no dia seguinte. Com crianças pequenas isso pesou bastante.",
+    "tags": [
+      "manutencao",
+      "chuveiro",
+      "familia"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-03-11T15:00:00.000Z" },
+    "resposta_hotel": {
+      "data": { "$date": "2026-03-12T15:00:00.000Z" },
+      "texto": "Patrícia, pedimos desculpas. Revisamos o sistema hidráulico do andar e oferecemos 10% na próxima estadia.",
+      "respondido_por": "PRF-006",
+      "compensacao": {
+        "tipo": "cupom",
+        "valor_pct": 10,
+        "codigo": "NEBULA10-PG"
+      }
+    }
+  },
+  {
+    "_id": "FBK-0007",
+    "hospedagem_id": "HOS-0007",
+    "reserva_id": "RES-0008",
+    "hospede": {
+      "_id": "HSP-007",
+      "nome": "Bruno Sato"
+    },
+    "quarto": {
+      "_id": "QRT-103",
+      "numero": "103"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 4,
+      "atendimento": 5,
+      "localizacao": 4,
+      "custo_beneficio": 5
+    },
+    "nota_geral": 4.6,
+    "comentario": "Finalmente um hotel que trata bem o meu cachorro! O Paçoca ganhou até caminha.",
+    "tags": [
+      "pet_friendly"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-04-08T15:00:00.000Z" },
+    "fotos": [
+      {
+        "url": "https://cdn.hotelnebula.com/fb/fbk7-1.jpg",
+        "legenda": "Paçoca na caminha do hotel"
+      }
+    ]
+  },
+  {
+    "_id": "FBK-0008",
+    "hospedagem_id": "HOS-0008",
+    "reserva_id": "RES-0009",
+    "hospede": {
+      "_id": "HSP-003",
+      "nome": "John Whitaker"
+    },
+    "quarto": {
+      "_id": "QRT-302",
+      "numero": "302"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 4,
+      "localizacao": 3,
+      "custo_beneficio": 4
+    },
+    "nota_geral": 4.2,
+    "comentario": "Lovely fireplace room, very quiet. Breakfast gluten-free options could be more varied.",
+    "tags": [
+      "lareira",
+      "gastronomia"
+    ],
+    "idioma": "en",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-04-23T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0009",
+    "hospedagem_id": "HOS-0009",
+    "reserva_id": "RES-0010",
+    "hospede": {
+      "_id": "HSP-008",
+      "nome": "Sofía Martínez"
+    },
+    "quarto": {
+      "_id": "QRT-402",
+      "numero": "402"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 5
+    },
+    "nota_geral": 5,
+    "comentario": "¡Increíble! La suite es enorme y la cena fue perfecta. Volveremos.",
+    "tags": [
+      "suite",
+      "gastronomia"
+    ],
+    "idioma": "es",
+    "canal": "app",
+    "data": { "$date": "2026-04-28T15:00:00.000Z" },
+    "fotos": [
+      {
+        "url": "https://cdn.hotelnebula.com/fb/fbk9-1.jpg",
+        "legenda": "Vista da varanda"
+      },
+      {
+        "url": "https://cdn.hotelnebula.com/fb/fbk9-2.jpg",
+        "legenda": "Jantar"
+      }
+    ]
+  },
+  {
+    "_id": "FBK-0010",
+    "hospedagem_id": "HOS-0010",
+    "reserva_id": "RES-0012",
+    "hospede": {
+      "_id": "HSP-005",
+      "nome": "Lucas Ferreira"
+    },
+    "quarto": {
+      "_id": "QRT-301",
+      "numero": "301"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 5,
+      "custo_beneficio": 4
+    },
+    "nota_geral": 4.8,
+    "comentario": "Comemoramos nosso aniversário de casamento e tudo estava perfeito, das pétalas ao jantar.",
+    "tags": [
+      "romantico",
+      "gastronomia",
+      "spa"
+    ],
+    "idioma": "pt",
+    "canal": "app",
+    "data": { "$date": "2026-06-16T15:00:00.000Z" },
+    "profissionais_elogiados": [
+      "PRF-003",
+      "PRF-004"
+    ]
+  },
+  {
+    "_id": "FBK-0011",
+    "hospedagem_id": "HOS-0011",
+    "reserva_id": "RES-0013",
+    "hospede": {
+      "_id": "HSP-004",
+      "nome": "Camila Nunes"
+    },
+    "quarto": {
+      "_id": "QRT-201",
+      "numero": "201"
+    },
+    "notas": {
+      "limpeza": 4,
+      "conforto": 4,
+      "atendimento": 4,
+      "localizacao": 5,
+      "custo_beneficio": 5
+    },
+    "nota_geral": 4.4,
+    "comentario": "Férias tranquilas, o desconto por estadia longa fez diferença.",
+    "tags": [
+      "custo_beneficio"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-07-12T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0012",
+    "hospedagem_id": "HOS-0013",
+    "reserva_id": "RES-0015",
+    "hospede": {
+      "_id": "HSP-006",
+      "nome": "Patrícia Gomes"
+    },
+    "quarto": {
+      "_id": "QRT-203",
+      "numero": "203"
+    },
+    "notas": {
+      "limpeza": 4,
+      "conforto": 4,
+      "atendimento": 5,
+      "localizacao": 4,
+      "custo_beneficio": 4
+    },
+    "nota_geral": 4.2,
+    "comentario": "Voltamos e desta vez o chuveiro estava ótimo. As crianças adoraram o cardápio infantil.",
+    "tags": [
+      "familia",
+      "gastronomia"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-08-02T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0013",
+    "hospedagem_id": "HOS-0014",
+    "reserva_id": "RES-0016",
+    "hospede": {
+      "_id": "HSP-009",
+      "nome": "Diego Ramos"
+    },
+    "quarto": {
+      "_id": "QRT-102",
+      "numero": "102"
+    },
+    "notas": {
+      "limpeza": 5,
+      "conforto": 5,
+      "atendimento": 5,
+      "localizacao": 4,
+      "custo_beneficio": 5
+    },
+    "nota_geral": 4.8,
+    "comentario": "Quarto realmente acessível, com barras e chuveiro sem degrau. Equipe muito atenciosa.",
+    "tags": [
+      "acessibilidade",
+      "atendimento"
+    ],
+    "idioma": "pt",
+    "canal": "pesquisa_email",
+    "data": { "$date": "2026-09-09T15:00:00.000Z" }
+  },
+  {
+    "_id": "FBK-0014",
+    "hospedagem_id": "HOS-0015",
+    "reserva_id": "RES-0017",
+    "hospede": {
+      "_id": "HSP-010",
+      "nome": "Helena Vasconcelos"
+    },
+    "quarto": {
+      "_id": "QRT-302",
+      "numero": "302"
+    },
+    "notas": {
+      "limpeza": 3,
+      "conforto": 4,
+      "atendimento": 3,
+      "localizacao": 4,
+      "custo_beneficio": 3
+    },
+    "nota_geral": 3.4,
+    "comentario": "A lareira é charmosa, mas encontramos poeira atrás dos móveis e a recepção demorou no check-in.",
+    "tags": [
+      "limpeza",
+      "recepcao"
+    ],
+    "idioma": "pt",
+    "canal": "app",
+    "data": { "$date": "2026-10-14T15:00:00.000Z" }
+  }
+]

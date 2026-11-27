@@ -1,0 +1,44 @@
+{
+  "_id": "FBK-0006",
+  "hospedagem_id": "HOS-0006",
+  "reserva_id": "RES-0007",
+  "hospede": {
+    "_id": "HSP-006",
+    "nome": "Patrícia Gomes"
+  },
+  "quarto": {
+    "_id": "QRT-203",
+    "numero": "203"
+  },
+  "notas": {
+    "limpeza": 3,
+    "conforto": 2,
+    "atendimento": 3,
+    "localizacao": 4,
+    "custo_beneficio": 2
+  },
+  "nota_geral": 2.8,
+  "comentario": "O chuveiro ficou fraco a noite inteira e só foi resolvido no dia seguinte. Com crianças pequenas isso pesou bastante.",
+  "tags": [
+    "manutencao",
+    "chuveiro",
+    "familia"
+  ],
+  "idioma": "pt",
+  "canal": "pesquisa_email",
+  "data": {
+    "$date": "2026-03-11T15:00:00.000Z"
+  },
+  "resposta_hotel": {
+    "data": {
+      "$date": "2026-03-12T15:00:00.000Z"
+    },
+    "texto": "Patrícia, pedimos desculpas. Revisamos o sistema hidráulico do andar e oferecemos 10% na próxima estadia.",
+    "respondido_por": "PRF-006",
+    "compensacao": {
+      "tipo": "cupom",
+      "valor_pct": 10,
+      "codigo": "NEBULA10-PG"
+    }
+  }
+}

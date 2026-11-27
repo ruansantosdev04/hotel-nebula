@@ -1,0 +1,322 @@
+[
+  {
+    "_id": "HSP-001",
+    "nome": "Marina Albuquerque",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "123.456.789-01"
+    },
+    "data_nascimento": { "$date": "1988-03-14T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "marina.albuquerque@email.com",
+      "telefone": "+55 11 98877-1122"
+    },
+    "endereco": {
+      "logradouro": "Rua das Acácias, 120",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "pais": "Brasil",
+      "cep": "04012-000"
+    },
+    "preferencias": [
+      "andar_alto",
+      "travesseiro_pluma",
+      "vista_mar"
+    ],
+    "fidelidade": {
+      "nivel": "ouro",
+      "pontos": 12850,
+      "desde": { "$date": "2023-06-01T15:00:00.000Z" }
+    },
+    "criado_em": { "$date": "2023-06-01T13:00:00.000Z" }
+  },
+  {
+    "_id": "HSP-002",
+    "nome": "Rafael Tavares",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "234.567.890-12"
+    },
+    "data_nascimento": { "$date": "1979-11-02T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "rafael.tavares@orionconsult.com",
+      "telefone": "+55 21 99654-3210"
+    },
+    "endereco": {
+      "logradouro": "Av. Atlântica, 2200, ap. 801",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "pais": "Brasil",
+      "cep": "22041-001"
+    },
+    "preferencias": [
+      "check_in_antecipado",
+      "mesa_de_trabalho"
+    ],
+    "fidelidade": {
+      "nivel": "prata",
+      "pontos": 4200,
+      "desde": { "$date": "2024-02-10T15:00:00.000Z" }
+    },
+    "empresa": {
+      "nome": "Orion Consultoria",
+      "cnpj": "12.345.678/0001-90",
+      "centro_custo": "VIAGENS-RJ"
+    },
+    "criado_em": { "$date": "2024-02-10T12:30:00.000Z" }
+  },
+  {
+    "_id": "HSP-003",
+    "nome": "John Whitaker",
+    "documento": {
+      "tipo": "PASSAPORTE",
+      "numero": "US5521887",
+      "pais_emissor": "EUA"
+    },
+    "data_nascimento": { "$date": "1971-07-22T15:00:00.000Z" },
+    "nacionalidade": "US",
+    "contato": {
+      "email": "j.whitaker@mail.us",
+      "telefone": "+1 512 555-0199"
+    },
+    "endereco": {
+      "logradouro": "1200 Congress Ave",
+      "cidade": "Austin",
+      "estado": "TX",
+      "pais": "Estados Unidos",
+      "zip": "78701"
+    },
+    "idiomas": [
+      "en"
+    ],
+    "preferencias": [
+      "vista_mar",
+      "jornal_impresso"
+    ],
+    "restricoes_alimentares": [
+      "sem_gluten"
+    ],
+    "fidelidade": {
+      "nivel": "diamante",
+      "pontos": 30500,
+      "desde": { "$date": "2022-09-15T15:00:00.000Z" }
+    },
+    "criado_em": { "$date": "2022-09-15T19:20:00.000Z" }
+  },
+  {
+    "_id": "HSP-004",
+    "nome": "Camila Nunes",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "345.678.901-23"
+    },
+    "data_nascimento": { "$date": "1995-05-30T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "camila.nunes@email.com",
+      "telefone": "+55 31 98123-4567"
+    },
+    "endereco": {
+      "logradouro": "Rua da Bahia, 900",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "pais": "Brasil",
+      "cep": "30160-011"
+    },
+    "preferencias": [
+      "quarto_silencioso"
+    ],
+    "criado_em": { "$date": "2026-01-05T23:10:00.000Z" }
+  },
+  {
+    "_id": "HSP-005",
+    "nome": "Lucas Ferreira",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "456.789.012-34"
+    },
+    "data_nascimento": { "$date": "1990-12-08T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "lucas.ferreira@email.com",
+      "telefone": "+55 41 99777-8899"
+    },
+    "endereco": {
+      "logradouro": "Rua XV de Novembro, 450",
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "pais": "Brasil",
+      "cep": "80020-310"
+    },
+    "preferencias": [
+      "champanhe_boas_vindas"
+    ],
+    "datas_especiais": [
+      {
+        "tipo": "aniversario_casamento",
+        "dia_mes": "12/06"
+      }
+    ],
+    "fidelidade": {
+      "nivel": "prata",
+      "pontos": 6100,
+      "desde": { "$date": "2025-08-20T15:00:00.000Z" }
+    },
+    "criado_em": { "$date": "2025-08-20T14:45:00.000Z" }
+  },
+  {
+    "_id": "HSP-006",
+    "nome": "Patrícia Gomes",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "567.890.123-45"
+    },
+    "data_nascimento": { "$date": "1986-09-19T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "patricia.gomes@email.com",
+      "telefone": "+55 71 98456-1230"
+    },
+    "endereco": {
+      "logradouro": "Av. Oceânica, 77",
+      "cidade": "Salvador",
+      "uf": "BA",
+      "pais": "Brasil",
+      "cep": "40170-010"
+    },
+    "preferencias": [
+      "berco",
+      "cardapio_infantil"
+    ],
+    "dependentes": [
+      {
+        "nome": "Theo Gomes",
+        "data_nascimento": { "$date": "2020-04-11T15:00:00.000Z" }
+      },
+      {
+        "nome": "Lara Gomes",
+        "data_nascimento": { "$date": "2023-01-27T15:00:00.000Z" }
+      }
+    ],
+    "fidelidade": {
+      "nivel": "bronze",
+      "pontos": 1800,
+      "desde": { "$date": "2025-12-01T15:00:00.000Z" }
+    },
+    "criado_em": { "$date": "2025-12-01T11:00:00.000Z" }
+  },
+  {
+    "_id": "HSP-007",
+    "nome": "Bruno Sato",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "678.901.234-56"
+    },
+    "data_nascimento": { "$date": "1992-02-25T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "bruno.sato@email.com",
+      "telefone": "+55 51 99321-6547"
+    },
+    "endereco": {
+      "logradouro": "Rua Padre Chagas, 300",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "pais": "Brasil",
+      "cep": "90570-080"
+    },
+    "preferencias": [
+      "pet_friendly"
+    ],
+    "pets": [
+      {
+        "nome": "Paçoca",
+        "especie": "cachorro",
+        "porte": "pequeno",
+        "vacinado": true
+      }
+    ],
+    "criado_em": { "$date": "2026-03-10T17:00:00.000Z" }
+  },
+  {
+    "_id": "HSP-008",
+    "nome": "Sofía Martínez",
+    "documento": {
+      "tipo": "DNI",
+      "numero": "AR-38455120",
+      "pais_emissor": "Argentina"
+    },
+    "data_nascimento": { "$date": "1993-10-03T15:00:00.000Z" },
+    "nacionalidade": "AR",
+    "contato": {
+      "email": "sofia.martinez@correo.ar",
+      "telefone": "+54 11 5555-7788"
+    },
+    "endereco": {
+      "logradouro": "Av. Corrientes 1500",
+      "cidade": "Buenos Aires",
+      "pais": "Argentina",
+      "cep": "C1042"
+    },
+    "idiomas": [
+      "es",
+      "pt"
+    ],
+    "preferencias": [
+      "vista_mar"
+    ],
+    "criado_em": { "$date": "2026-03-28T22:00:00.000Z" }
+  },
+  {
+    "_id": "HSP-009",
+    "nome": "Diego Ramos",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "789.012.345-67"
+    },
+    "data_nascimento": { "$date": "1984-06-17T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "diego.ramos@email.com",
+      "telefone": "+55 81 98765-0001"
+    },
+    "endereco": {
+      "logradouro": "Rua do Bom Jesus, 50",
+      "cidade": "Recife",
+      "uf": "PE",
+      "pais": "Brasil",
+      "cep": "50030-170"
+    },
+    "acessibilidade": {
+      "necessidade": "cadeira_de_rodas",
+      "observacoes": "Necessita quarto adaptado e vaga próxima ao elevador"
+    },
+    "criado_em": { "$date": "2026-08-01T13:00:00.000Z" }
+  },
+  {
+    "_id": "HSP-010",
+    "nome": "Helena Vasconcelos",
+    "documento": {
+      "tipo": "CPF",
+      "numero": "890.123.456-78"
+    },
+    "data_nascimento": { "$date": "1999-01-09T15:00:00.000Z" },
+    "nacionalidade": "BR",
+    "contato": {
+      "email": "helena.v@email.com"
+    },
+    "endereco": {
+      "cidade": "Florianópolis",
+      "uf": "SC",
+      "pais": "Brasil"
+    },
+    "fidelidade": {
+      "nivel": "bronze",
+      "pontos": 900,
+      "desde": { "$date": "2026-09-20T15:00:00.000Z" }
+    },
+    "criado_em": { "$date": "2026-09-21T00:30:00.000Z" }
+  }
+]

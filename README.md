@@ -1,0 +1,74 @@
+# 🌌 Hotel Nebula: Banco de Dados Não Relacional
+
+Projeto de banco de dados **orientado a documentos (MongoDB)** para a rede Hotel Nebula. Ele organiza hóspedes, quartos, reservas, hospedagens, serviços, pagamentos, profissionais e avaliações e serve de base para uma futura **API de gestão hoteleira**.
+
+O projeto passa por quatro etapas: compreensão do problema → modelagem → implementação → extração de dados.
+
+## Estrutura do repositório
+
+```
+hotel-nebula/
+├── parte1-modelagem/            # Parte 1 — Origem do Sistema
+│   ├── README.md                # núcleos, coleções, embed × referência, justificativas, esquema
+│   └── exemplos/                # exemplos de documentos JSON de cada coleção
+├── parte2-implementacao/        # Parte 2 — Montagem do Núcleo
+│   ├── README.md                # arquitetura adotada
+│   ├── 01_criar_colecoes.js     # coleções + validação $jsonSchema + índices
+│   ├── 02_inserir_dados.js      # inserção dos documentos
+│   ├── dados-exportados/        # coleções exportadas (Extended JSON)
+│   └── importar_json.sh         # importação alternativa via mongoimport
+└── parte3-consultas/            # Parte 3 — Radar de Comando
+    ├── README.md                # perguntas de negócio, consultas e resultados
+    └── consultas.js             # 27 consultas (find + aggregation)
+```
+
+## Entregas
+
+| Parte | Entregáveis | Onde |
+|---|---|---|
+| **1. Origem do Sistema** | estrutura do banco, descrição das coleções e documentos, proposta de modelagem, justificativas, esquema inicial, exemplos JSON | [`parte1-modelagem/`](parte1-modelagem/README.md) |
+| **2. Montagem do Núcleo** | script de criação e de inserção, coleções exportadas, conjunto de documentos, explicação da arquitetura | [`parte2-implementacao/`](parte2-implementacao/README.md) |
+| **3. Radar de Comando** | consultas por característica de quarto, hóspedes recorrentes, faturamento por período e ocupação | [`parte3-consultas/`](parte3-consultas/README.md) |
+
+## Coleções
+
+| Coleção | Conteúdo | Docs |
+|---|---|---:|
+| `hospedes` | cadastro, documento, contato, preferências, fidelidade | 10 |
+| `quartos` | tipo, preço, capacidade, características (tags), manutenção | 10 |
+| `profissionais` | equipe por setor, especialidades, certificações | 8 |
+| `servicos` | catálogo de serviços extras | 8 |
+| `reservas` | período, valores, status e histórico de status | 19 |
+| `hospedagens` | estadia real com serviços consumidos embutidos | 15 |
+| `pagamentos` | transações (sinal, saldo, integral) por método | 29 |
+| `feedbacks` | avaliações por critério, comentários e respostas | 14 |
+
+## Como rodar
+
+Requisitos: **MongoDB 5.0+** e **mongosh** (ou um cluster gratuito no MongoDB Atlas).
+
+```bash
+docker run -d --name nebula-mongo -p 27017:27017 mongo:7
+```
+
+```bash
+mongosh "mongodb://localhost:27017" --file parte2-implementacao/01_criar_colecoes.js
+```
+
+```bash
+mongosh "mongodb://localhost:27017" --file parte2-implementacao/02_inserir_dados.js
+```
+
+```bash
+mongosh "mongodb://localhost:27017" --file parte3-consultas/consultas.js
+```
+
+## Principais decisões de modelagem
+
+- **Reserva → hóspede/quarto:** referência + *snapshot* dos campos mais exibidos (referência estendida).
+- **Avaliações:** coleção própria `feedbacks`; o quarto guarda só um resumo calculado (média e total).
+- **Serviços consumidos:** embutidos na hospedagem, com snapshot do preço; o catálogo fica em `servicos`.
+- **Histórico:** array de eventos `historico_status[]`, snapshots de preço e coleções próprias para tudo que cresce sem limite.
+- **Flexibilidade:** `$jsonSchema` valida só o núcleo; campos variáveis (pets, empresa, detalhes de pagamento) são livres.
+
+O detalhamento está em [`parte1-modelagem/README.md`](parte1-modelagem/README.md).

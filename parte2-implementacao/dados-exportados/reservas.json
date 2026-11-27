@@ -1,0 +1,928 @@
+[
+  {
+    "_id": "RES-0001",
+    "hospede": {
+      "_id": "HSP-001",
+      "nome": "Marina Albuquerque",
+      "email": "marina.albuquerque@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-301",
+      "numero": "301",
+      "tipo": "luxo"
+    },
+    "data_checkin": { "$date": "2025-12-20T17:00:00.000Z" },
+    "data_checkout": { "$date": "2025-12-27T15:00:00.000Z" },
+    "noites": 7,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 850,
+    "valor_estimado": 5950,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2025-10-02T13:15:00.000Z" },
+    "solicitacoes_especiais": [
+      "decoração de Natal no quarto"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2025-10-02T13:15:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2025-10-02T14:15:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2025-12-20T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2025-12-27T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0002",
+    "hospede": {
+      "_id": "HSP-002",
+      "nome": "Rafael Tavares",
+      "email": "rafael.tavares@orionconsult.com"
+    },
+    "quarto": {
+      "_id": "QRT-201",
+      "numero": "201",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2025-12-28T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-01-02T15:00:00.000Z" },
+    "noites": 5,
+    "ocupantes": {
+      "adultos": 1,
+      "criancas": 0
+    },
+    "valor_diaria": 480,
+    "valor_estimado": 2400,
+    "canal": "telefone",
+    "status": "concluida",
+    "criada_em": { "$date": "2025-11-18T18:40:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2025-11-18T18:40:00.000Z" },
+        "origem": "telefone"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2025-11-18T19:40:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2025-12-28T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-01-02T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0003",
+    "hospede": {
+      "_id": "HSP-003",
+      "nome": "John Whitaker",
+      "email": "j.whitaker@mail.us"
+    },
+    "quarto": {
+      "_id": "QRT-401",
+      "numero": "401",
+      "tipo": "suite_presidencial"
+    },
+    "data_checkin": { "$date": "2026-01-10T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-01-14T15:00:00.000Z" },
+    "noites": 4,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 1800,
+    "valor_estimado": 7200,
+    "canal": "agencia",
+    "status": "concluida",
+    "criada_em": { "$date": "2025-12-01T01:05:00.000Z" },
+    "agencia": {
+      "nome": "Blue Horizon Travel",
+      "comissao_pct": 10,
+      "localizador": "BHT-77812"
+    },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2025-12-01T01:05:00.000Z" },
+        "origem": "agencia"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2025-12-01T02:05:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-01-10T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-01-14T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0004",
+    "hospede": {
+      "_id": "HSP-004",
+      "nome": "Camila Nunes",
+      "email": "camila.nunes@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-102",
+      "numero": "102",
+      "tipo": "standard"
+    },
+    "data_checkin": { "$date": "2026-01-23T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-01-25T15:00:00.000Z" },
+    "noites": 2,
+    "ocupantes": {
+      "adultos": 1,
+      "criancas": 0
+    },
+    "valor_diaria": 360,
+    "valor_estimado": 720,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-01-05T23:12:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-01-05T23:12:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-01-06T00:12:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-01-23T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-01-25T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0005",
+    "hospede": {
+      "_id": "HSP-005",
+      "nome": "Lucas Ferreira",
+      "email": "lucas.ferreira@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-202",
+      "numero": "202",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-02-13T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-02-17T15:00:00.000Z" },
+    "noites": 4,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 520,
+    "valor_estimado": 2080,
+    "canal": "app",
+    "status": "concluida",
+    "criada_em": { "$date": "2025-12-15T12:00:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2025-12-15T12:00:00.000Z" },
+        "origem": "app"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2025-12-15T13:00:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-02-13T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-02-17T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0006",
+    "hospede": {
+      "_id": "HSP-001",
+      "nome": "Marina Albuquerque",
+      "email": "marina.albuquerque@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-202",
+      "numero": "202",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-02-20T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-02-22T15:00:00.000Z" },
+    "noites": 2,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 520,
+    "valor_estimado": 1040,
+    "canal": "app",
+    "status": "cancelada",
+    "criada_em": { "$date": "2026-01-28T21:30:00.000Z" },
+    "cancelamento": {
+      "data": { "$date": "2026-02-10T11:00:00.000Z" },
+      "motivo": "Mudança de agenda",
+      "multa": 0
+    },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-01-28T21:30:00.000Z" },
+        "origem": "app"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-01-28T22:30:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "cancelada",
+        "data": { "$date": "2026-02-10T11:00:00.000Z" },
+        "origem": "hospede"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0007",
+    "hospede": {
+      "_id": "HSP-006",
+      "nome": "Patrícia Gomes",
+      "email": "patricia.gomes@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-203",
+      "numero": "203",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-03-06T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-03-09T15:00:00.000Z" },
+    "noites": 3,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 2
+    },
+    "valor_diaria": 560,
+    "valor_estimado": 1680,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-02-01T16:00:00.000Z" },
+    "solicitacoes_especiais": [
+      "berço",
+      "cardápio infantil"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-02-01T16:00:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-02-01T17:00:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-03-06T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-03-09T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0008",
+    "hospede": {
+      "_id": "HSP-007",
+      "nome": "Bruno Sato",
+      "email": "bruno.sato@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-103",
+      "numero": "103",
+      "tipo": "standard"
+    },
+    "data_checkin": { "$date": "2026-04-03T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-04-06T15:00:00.000Z" },
+    "noites": 3,
+    "ocupantes": {
+      "adultos": 1,
+      "criancas": 0
+    },
+    "valor_diaria": 300,
+    "valor_estimado": 900,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-03-10T17:05:00.000Z" },
+    "solicitacoes_especiais": [
+      "hospedagem com pet (Paçoca)"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-03-10T17:05:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-03-10T18:05:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-04-03T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-04-06T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0009",
+    "hospede": {
+      "_id": "HSP-003",
+      "nome": "John Whitaker",
+      "email": "j.whitaker@mail.us"
+    },
+    "quarto": {
+      "_id": "QRT-302",
+      "numero": "302",
+      "tipo": "luxo"
+    },
+    "data_checkin": { "$date": "2026-04-17T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-04-21T15:00:00.000Z" },
+    "noites": 4,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 790,
+    "valor_estimado": 3160,
+    "canal": "agencia",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-03-02T14:11:00.000Z" },
+    "agencia": {
+      "nome": "Blue Horizon Travel",
+      "comissao_pct": 10,
+      "localizador": "BHT-80190"
+    },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-03-02T14:11:00.000Z" },
+        "origem": "agencia"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-03-02T15:11:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-04-17T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-04-21T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0010",
+    "hospede": {
+      "_id": "HSP-008",
+      "nome": "Sofía Martínez",
+      "email": "sofia.martinez@correo.ar"
+    },
+    "quarto": {
+      "_id": "QRT-402",
+      "numero": "402",
+      "tipo": "suite_master"
+    },
+    "data_checkin": { "$date": "2026-04-24T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-04-26T15:00:00.000Z" },
+    "noites": 2,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 1350,
+    "valor_estimado": 2700,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-03-28T22:20:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-03-28T22:20:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-03-28T23:20:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-04-24T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-04-26T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0011",
+    "hospede": {
+      "_id": "HSP-002",
+      "nome": "Rafael Tavares",
+      "email": "rafael.tavares@orionconsult.com"
+    },
+    "quarto": {
+      "_id": "QRT-101",
+      "numero": "101",
+      "tipo": "standard"
+    },
+    "data_checkin": { "$date": "2026-05-15T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-05-17T15:00:00.000Z" },
+    "noites": 2,
+    "ocupantes": {
+      "adultos": 1,
+      "criancas": 0
+    },
+    "valor_diaria": 320,
+    "valor_estimado": 640,
+    "canal": "telefone",
+    "status": "no_show",
+    "criada_em": { "$date": "2026-05-02T13:00:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-05-02T13:00:00.000Z" },
+        "origem": "telefone"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-05-02T14:00:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "no_show",
+        "data": { "$date": "2026-05-17T15:00:00.000Z" },
+        "origem": "recepcao",
+        "obs": "Hóspede não compareceu"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0012",
+    "hospede": {
+      "_id": "HSP-005",
+      "nome": "Lucas Ferreira",
+      "email": "lucas.ferreira@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-301",
+      "numero": "301",
+      "tipo": "luxo"
+    },
+    "data_checkin": { "$date": "2026-06-12T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-06-14T15:00:00.000Z" },
+    "noites": 2,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 850,
+    "valor_estimado": 1700,
+    "canal": "app",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-05-21T00:00:00.000Z" },
+    "solicitacoes_especiais": [
+      "pétalas de rosa",
+      "champanhe de boas-vindas"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-05-21T00:00:00.000Z" },
+        "origem": "app"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-05-21T01:00:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-06-12T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-06-14T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0013",
+    "hospede": {
+      "_id": "HSP-004",
+      "nome": "Camila Nunes",
+      "email": "camila.nunes@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-201",
+      "numero": "201",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-07-03T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-07-10T15:00:00.000Z" },
+    "noites": 7,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 480,
+    "valor_estimado": 3360,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-05-11T15:30:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-05-11T15:30:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-05-11T16:30:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-07-03T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-07-10T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0014",
+    "hospede": {
+      "_id": "HSP-001",
+      "nome": "Marina Albuquerque",
+      "email": "marina.albuquerque@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-401",
+      "numero": "401",
+      "tipo": "suite_presidencial"
+    },
+    "data_checkin": { "$date": "2026-07-17T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-07-20T15:00:00.000Z" },
+    "noites": 3,
+    "ocupantes": {
+      "adultos": 4,
+      "criancas": 0
+    },
+    "valor_diaria": 1800,
+    "valor_estimado": 5400,
+    "canal": "app",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-06-01T12:45:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-06-01T12:45:00.000Z" },
+        "origem": "app"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-06-01T13:45:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-07-17T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-07-20T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0015",
+    "hospede": {
+      "_id": "HSP-006",
+      "nome": "Patrícia Gomes",
+      "email": "patricia.gomes@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-203",
+      "numero": "203",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-07-24T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-07-31T15:00:00.000Z" },
+    "noites": 7,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 2
+    },
+    "valor_diaria": 560,
+    "valor_estimado": 3920,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-04-15T19:00:00.000Z" },
+    "solicitacoes_especiais": [
+      "berço"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-04-15T19:00:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-04-15T20:00:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-07-24T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-07-31T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0016",
+    "hospede": {
+      "_id": "HSP-009",
+      "nome": "Diego Ramos",
+      "email": "diego.ramos@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-102",
+      "numero": "102",
+      "tipo": "standard"
+    },
+    "data_checkin": { "$date": "2026-09-04T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-09-07T15:00:00.000Z" },
+    "noites": 3,
+    "ocupantes": {
+      "adultos": 1,
+      "criancas": 0
+    },
+    "valor_diaria": 360,
+    "valor_estimado": 1080,
+    "canal": "telefone",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-08-01T13:05:00.000Z" },
+    "solicitacoes_especiais": [
+      "vaga PcD próxima ao elevador"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-08-01T13:05:00.000Z" },
+        "origem": "telefone"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-08-01T14:05:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-09-04T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-09-07T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0017",
+    "hospede": {
+      "_id": "HSP-010",
+      "nome": "Helena Vasconcelos",
+      "email": "helena.v@email.com"
+    },
+    "quarto": {
+      "_id": "QRT-302",
+      "numero": "302",
+      "tipo": "luxo"
+    },
+    "data_checkin": { "$date": "2026-10-09T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-10-12T15:00:00.000Z" },
+    "noites": 3,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 790,
+    "valor_estimado": 2370,
+    "canal": "site",
+    "status": "concluida",
+    "criada_em": { "$date": "2026-09-21T00:35:00.000Z" },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-09-21T00:35:00.000Z" },
+        "origem": "site"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-09-21T01:35:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      },
+      {
+        "status": "em_andamento",
+        "data": { "$date": "2026-10-09T17:00:00.000Z" },
+        "origem": "recepcao"
+      },
+      {
+        "status": "concluida",
+        "data": { "$date": "2026-10-12T15:00:00.000Z" },
+        "origem": "recepcao"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0018",
+    "hospede": {
+      "_id": "HSP-003",
+      "nome": "John Whitaker",
+      "email": "j.whitaker@mail.us"
+    },
+    "quarto": {
+      "_id": "QRT-202",
+      "numero": "202",
+      "tipo": "superior"
+    },
+    "data_checkin": { "$date": "2026-12-18T17:00:00.000Z" },
+    "data_checkout": { "$date": "2026-12-22T15:00:00.000Z" },
+    "noites": 4,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "valor_diaria": 520,
+    "valor_estimado": 2080,
+    "canal": "agencia",
+    "status": "confirmada",
+    "criada_em": { "$date": "2026-11-20T10:50:00.000Z" },
+    "agencia": {
+      "nome": "Blue Horizon Travel",
+      "comissao_pct": 10,
+      "localizador": "BHT-91544"
+    },
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-11-20T10:50:00.000Z" },
+        "origem": "agencia"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-11-20T11:50:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      }
+    ]
+  },
+  {
+    "_id": "RES-0019",
+    "hospede": {
+      "_id": "HSP-002",
+      "nome": "Rafael Tavares",
+      "email": "rafael.tavares@orionconsult.com"
+    },
+    "quarto": {
+      "_id": "QRT-402",
+      "numero": "402",
+      "tipo": "suite_master"
+    },
+    "data_checkin": { "$date": "2026-12-29T17:00:00.000Z" },
+    "data_checkout": { "$date": "2027-01-02T15:00:00.000Z" },
+    "noites": 4,
+    "ocupantes": {
+      "adultos": 2,
+      "criancas": 1
+    },
+    "valor_diaria": 1350,
+    "valor_estimado": 5400,
+    "canal": "telefone",
+    "status": "confirmada",
+    "criada_em": { "$date": "2026-11-25T20:10:00.000Z" },
+    "solicitacoes_especiais": [
+      "réveillon: mesa no terraço"
+    ],
+    "historico_status": [
+      {
+        "status": "pendente",
+        "data": { "$date": "2026-11-25T20:10:00.000Z" },
+        "origem": "telefone"
+      },
+      {
+        "status": "confirmada",
+        "data": { "$date": "2026-11-25T21:10:00.000Z" },
+        "origem": "sistema",
+        "obs": "Pagamento/garantia recebido"
+      }
+    ]
+  }
+]

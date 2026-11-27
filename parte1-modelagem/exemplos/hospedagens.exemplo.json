@@ -1,0 +1,115 @@
+{
+  "_id": "HOS-0001",
+  "reserva_id": "RES-0001",
+  "hospede": {
+    "_id": "HSP-001",
+    "nome": "Marina Albuquerque"
+  },
+  "quarto": {
+    "_id": "QRT-301",
+    "numero": "301",
+    "tipo": "luxo"
+  },
+  "checkin_real": {
+    "$date": "2025-12-20T17:00:00.000Z"
+  },
+  "checkout_real": {
+    "$date": "2025-12-27T15:00:00.000Z"
+  },
+  "ocupantes": [
+    {
+      "nome": "Marina Albuquerque",
+      "principal": true
+    },
+    {
+      "nome": "Eduardo Albuquerque",
+      "parentesco": "cônjuge"
+    }
+  ],
+  "servicos_consumidos": [
+    {
+      "servico_id": "SRV-004",
+      "nome": "Transfer aeroporto",
+      "categoria": "transporte",
+      "data": {
+        "$date": "2025-12-20T14:00:00.000Z"
+      },
+      "profissional_id": "PRF-005",
+      "quantidade": 1,
+      "valor_unitario": 180,
+      "valor_total": 180,
+      "observacoes": "Aeroporto → hotel"
+    },
+    {
+      "servico_id": "SRV-001",
+      "nome": "Café da manhã no quarto",
+      "categoria": "alimentacao",
+      "data": {
+        "$date": "2025-12-21T11:30:00.000Z"
+      },
+      "profissional_id": "PRF-003",
+      "quantidade": 2,
+      "valor_unitario": 65,
+      "valor_total": 130
+    },
+    {
+      "servico_id": "SRV-005",
+      "nome": "Jantar romântico",
+      "categoria": "alimentacao",
+      "data": {
+        "$date": "2025-12-24T23:00:00.000Z"
+      },
+      "profissional_id": "PRF-003",
+      "quantidade": 1,
+      "valor_unitario": 390,
+      "valor_total": 390,
+      "observacoes": "Ceia de Natal no terraço"
+    },
+    {
+      "servico_id": "SRV-002",
+      "nome": "Massagem relaxante (60 min)",
+      "categoria": "spa",
+      "data": {
+        "$date": "2025-12-25T19:00:00.000Z"
+      },
+      "profissional_id": "PRF-004",
+      "quantidade": 1,
+      "valor_unitario": 220,
+      "valor_total": 220
+    },
+    {
+      "servico_id": "SRV-006",
+      "nome": "Frigobar",
+      "categoria": "alimentacao",
+      "data": {
+        "$date": "2025-12-27T01:00:00.000Z"
+      },
+      "profissional_id": null,
+      "itens": [
+        {
+          "item": "agua",
+          "quantidade": 4,
+          "valor_unitario": 8,
+          "valor_total": 32
+        },
+        {
+          "item": "espumante",
+          "quantidade": 1,
+          "valor_unitario": 120,
+          "valor_total": 120
+        }
+      ],
+      "quantidade": 5,
+      "valor_total": 152
+    }
+  ],
+  "ocorrencias": [],
+  "valores": {
+    "diarias": 5950,
+    "servicos": 1072,
+    "descontos": 0,
+    "total": 7022
+  },
+  "atendido_por": "PRF-001",
+  "status": "finalizada"
+}

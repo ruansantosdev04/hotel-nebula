@@ -1,0 +1,30 @@
+{
+  "_id": "PRF-004",
+  "nome": "Kaori Tanaka",
+  "cargo": "Massoterapeuta",
+  "setor": "spa",
+  "admissao": {
+    "$date": "2022-05-02T15:00:00.000Z"
+  },
+  "turno": "tarde",
+  "especialidades": [
+    "massagem_relaxante",
+    "shiatsu",
+    "pedras_quentes"
+  ],
+  "certificacoes": [
+    {
+      "nome": "Formação em Shiatsu",
+      "ano": 2018
+    },
+    {
+      "nome": "Aromaterapia clínica",
+      "ano": 2021
+    }
+  ],
+  "ativo": true,
+  "contato": {
+    "email": "kaori.tanaka@hotelnebula.com",
+    "ramal": "402"
+  }
+}

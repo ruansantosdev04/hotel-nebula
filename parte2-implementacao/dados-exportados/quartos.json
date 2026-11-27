@@ -1,0 +1,386 @@
+[
+  {
+    "_id": "QRT-101",
+    "numero": "101",
+    "andar": 1,
+    "tipo": "standard",
+    "area_m2": 22,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "camas": [
+      {
+        "tipo": "casal",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 320,
+    "caracteristicas": [
+      "vista_jardim",
+      "ar_condicionado",
+      "wifi",
+      "smart_tv"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [
+      {
+        "data": { "$date": "2026-08-14T15:00:00.000Z" },
+        "tipo": "preventiva",
+        "descricao": "Troca do filtro do ar-condicionado",
+        "profissional_id": "PRF-007"
+      }
+    ],
+    "avaliacoes_resumo": {
+      "media": null,
+      "total": 0
+    }
+  },
+  {
+    "_id": "QRT-102",
+    "numero": "102",
+    "andar": 1,
+    "tipo": "standard",
+    "area_m2": 28,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 1
+    },
+    "camas": [
+      {
+        "tipo": "casal",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 360,
+    "caracteristicas": [
+      "vista_cidade",
+      "ar_condicionado",
+      "wifi",
+      "acessivel"
+    ],
+    "status": "disponivel",
+    "acessibilidade": {
+      "barras_apoio": true,
+      "porta_larga_cm": 90,
+      "chuveiro_sem_degrau": true,
+      "altura_cama_cm": 46
+    },
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.1,
+      "total": 2
+    }
+  },
+  {
+    "_id": "QRT-103",
+    "numero": "103",
+    "andar": 1,
+    "tipo": "standard",
+    "area_m2": 24,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "camas": [
+      {
+        "tipo": "casal",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 300,
+    "caracteristicas": [
+      "vista_jardim",
+      "ar_condicionado",
+      "wifi",
+      "pet_friendly"
+    ],
+    "status": "disponivel",
+    "politica_pet": {
+      "portes_aceitos": [
+        "pequeno",
+        "medio"
+      ],
+      "taxa_diaria": 0,
+      "itens": [
+        "cama_pet",
+        "comedouro"
+      ]
+    },
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.6,
+      "total": 1
+    }
+  },
+  {
+    "_id": "QRT-201",
+    "numero": "201",
+    "andar": 2,
+    "tipo": "superior",
+    "area_m2": 30,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 1
+    },
+    "camas": [
+      {
+        "tipo": "queen",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 480,
+    "caracteristicas": [
+      "vista_mar",
+      "varanda",
+      "ar_condicionado",
+      "wifi",
+      "frigobar"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.3,
+      "total": 2
+    }
+  },
+  {
+    "_id": "QRT-202",
+    "numero": "202",
+    "andar": 2,
+    "tipo": "superior",
+    "area_m2": 32,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "camas": [
+      {
+        "tipo": "queen",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 520,
+    "caracteristicas": [
+      "vista_mar",
+      "banheira",
+      "ar_condicionado",
+      "wifi",
+      "frigobar"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [
+      {
+        "data": { "$date": "2026-10-02T15:00:00.000Z" },
+        "tipo": "corretiva",
+        "descricao": "Vedação da banheira",
+        "profissional_id": "PRF-007"
+      }
+    ],
+    "avaliacoes_resumo": {
+      "media": 4.8,
+      "total": 1
+    }
+  },
+  {
+    "_id": "QRT-203",
+    "numero": "203",
+    "andar": 2,
+    "tipo": "superior",
+    "area_m2": 40,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 2
+    },
+    "camas": [
+      {
+        "tipo": "casal",
+        "quantidade": 1
+      },
+      {
+        "tipo": "solteiro",
+        "quantidade": 2
+      }
+    ],
+    "preco_diaria": 560,
+    "caracteristicas": [
+      "vista_cidade",
+      "ar_condicionado",
+      "wifi",
+      "frigobar",
+      "familia",
+      "berco_disponivel"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [
+      {
+        "data": { "$date": "2026-03-08T15:00:00.000Z" },
+        "tipo": "corretiva",
+        "descricao": "Ajuste na pressão do chuveiro",
+        "profissional_id": "PRF-007"
+      }
+    ],
+    "avaliacoes_resumo": {
+      "media": 3.5,
+      "total": 2
+    }
+  },
+  {
+    "_id": "QRT-301",
+    "numero": "301",
+    "andar": 3,
+    "tipo": "luxo",
+    "area_m2": 45,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 1
+    },
+    "camas": [
+      {
+        "tipo": "king",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 850,
+    "caracteristicas": [
+      "vista_mar",
+      "banheira",
+      "varanda",
+      "luxo",
+      "ar_condicionado",
+      "wifi",
+      "frigobar",
+      "cafeteira_expresso"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.8,
+      "total": 2
+    }
+  },
+  {
+    "_id": "QRT-302",
+    "numero": "302",
+    "andar": 3,
+    "tipo": "luxo",
+    "area_m2": 42,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "camas": [
+      {
+        "tipo": "king",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 790,
+    "caracteristicas": [
+      "vista_montanha",
+      "banheira",
+      "lareira",
+      "luxo",
+      "ar_condicionado",
+      "wifi",
+      "frigobar"
+    ],
+    "status": "manutencao",
+    "manutencoes_recentes": [
+      {
+        "data": { "$date": "2026-11-25T15:00:00.000Z" },
+        "tipo": "corretiva",
+        "descricao": "Revisão da chaminé da lareira",
+        "profissional_id": "PRF-007",
+        "previsao_termino": { "$date": "2026-11-29T15:00:00.000Z" }
+      }
+    ],
+    "avaliacoes_resumo": {
+      "media": 3.8,
+      "total": 2
+    }
+  },
+  {
+    "_id": "QRT-401",
+    "numero": "401",
+    "andar": 4,
+    "tipo": "suite_presidencial",
+    "area_m2": 120,
+    "capacidade": {
+      "adultos": 4,
+      "criancas": 2
+    },
+    "camas": [
+      {
+        "tipo": "king",
+        "quantidade": 2
+      }
+    ],
+    "preco_diaria": 1800,
+    "caracteristicas": [
+      "vista_mar",
+      "banheira",
+      "hidromassagem",
+      "luxo",
+      "piscina_privativa",
+      "mordomo",
+      "sala_estar",
+      "varanda",
+      "wifi",
+      "frigobar"
+    ],
+    "status": "disponivel",
+    "extras_suite": {
+      "mordomo_24h": true,
+      "adega": {
+        "garrafas": 24
+      },
+      "sala_reuniao": {
+        "lugares": 8
+      }
+    },
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 5,
+      "total": 1
+    }
+  },
+  {
+    "_id": "QRT-402",
+    "numero": "402",
+    "andar": 4,
+    "tipo": "suite_master",
+    "area_m2": 80,
+    "capacidade": {
+      "adultos": 3,
+      "criancas": 1
+    },
+    "camas": [
+      {
+        "tipo": "king",
+        "quantidade": 1
+      },
+      {
+        "tipo": "sofa_cama",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 1350,
+    "caracteristicas": [
+      "vista_mar",
+      "luxo",
+      "sala_estar",
+      "varanda",
+      "ar_condicionado",
+      "wifi",
+      "frigobar",
+      "cafeteira_expresso"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 5,
+      "total": 1
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "SRV-002",
+    "nome": "Massagem relaxante (60 min)",
+    "categoria": "spa",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 220,
+      "unidade": "sessao"
+    },
+    "detalhes": {
+      "duracao_min": 60,
+      "requer_agendamento": true,
+      "setor_responsavel": "spa"
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-006",
+    "nome": "Frigobar",
+    "categoria": "alimentacao",
+    "cobranca": {
+      "modelo": "por_item",
+      "preco": null,
+      "unidade": "item",
+      "itens": [
+        {
+          "item": "agua",
+          "preco": 8
+        },
+        {
+          "item": "refrigerante",
+          "preco": 10
+        },
+        {
+          "item": "chocolate",
+          "preco": 15
+        },
+        {
+          "item": "espumante",
+          "preco": 120
+        }
+      ]
+    },
+    "ativo": true
+  }
+]

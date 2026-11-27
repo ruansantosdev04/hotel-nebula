@@ -1,0 +1,62 @@
+{
+  "_id": "RES-0006",
+  "hospede": {
+    "_id": "HSP-001",
+    "nome": "Marina Albuquerque",
+    "email": "marina.albuquerque@email.com"
+  },
+  "quarto": {
+    "_id": "QRT-202",
+    "numero": "202",
+    "tipo": "superior"
+  },
+  "data_checkin": {
+    "$date": "2026-02-20T17:00:00.000Z"
+  },
+  "data_checkout": {
+    "$date": "2026-02-22T15:00:00.000Z"
+  },
+  "noites": 2,
+  "ocupantes": {
+    "adultos": 2,
+    "criancas": 0
+  },
+  "valor_diaria": 520,
+  "valor_estimado": 1040,
+  "canal": "app",
+  "status": "cancelada",
+  "criada_em": {
+    "$date": "2026-01-28T21:30:00.000Z"
+  },
+  "cancelamento": {
+    "data": {
+      "$date": "2026-02-10T11:00:00.000Z"
+    },
+    "motivo": "Mudança de agenda",
+    "multa": 0
+  },
+  "historico_status": [
+    {
+      "status": "pendente",
+      "data": {
+        "$date": "2026-01-28T21:30:00.000Z"
+      },
+      "origem": "app"
+    },
+    {
+      "status": "confirmada",
+      "data": {
+        "$date": "2026-01-28T22:30:00.000Z"
+      },
+      "origem": "sistema",
+      "obs": "Pagamento/garantia recebido"
+    },
+    {
+      "status": "cancelada",
+      "data": {
+        "$date": "2026-02-10T11:00:00.000Z"
+      },
+      "origem": "hospede"
+    }
+  ]
+}

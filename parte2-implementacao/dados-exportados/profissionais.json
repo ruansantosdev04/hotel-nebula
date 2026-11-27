@@ -1,0 +1,150 @@
+[
+  {
+    "_id": "PRF-001",
+    "nome": "Aline Costa",
+    "cargo": "Recepcionista",
+    "setor": "recepcao",
+    "admissao": { "$date": "2021-03-01T15:00:00.000Z" },
+    "turno": "manha",
+    "idiomas": [
+      "pt",
+      "en",
+      "es"
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "aline.costa@hotelnebula.com",
+      "ramal": "101"
+    }
+  },
+  {
+    "_id": "PRF-002",
+    "nome": "Joana Ribeiro",
+    "cargo": "Camareira",
+    "setor": "governanca",
+    "admissao": { "$date": "2019-08-12T15:00:00.000Z" },
+    "turno": "manha",
+    "andares_responsavel": [
+      1,
+      2
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "joana.ribeiro@hotelnebula.com",
+      "ramal": "210"
+    }
+  },
+  {
+    "_id": "PRF-003",
+    "nome": "André Moreau",
+    "cargo": "Chef executivo",
+    "setor": "alimentos_bebidas",
+    "admissao": { "$date": "2020-01-15T15:00:00.000Z" },
+    "turno": "tarde",
+    "especialidades": [
+      "cozinha_francesa",
+      "frutos_do_mar"
+    ],
+    "certificacoes": [
+      {
+        "nome": "Le Cordon Bleu — Cuisine",
+        "ano": 2012
+      }
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "andre.moreau@hotelnebula.com",
+      "ramal": "305"
+    }
+  },
+  {
+    "_id": "PRF-004",
+    "nome": "Kaori Tanaka",
+    "cargo": "Massoterapeuta",
+    "setor": "spa",
+    "admissao": { "$date": "2022-05-02T15:00:00.000Z" },
+    "turno": "tarde",
+    "especialidades": [
+      "massagem_relaxante",
+      "shiatsu",
+      "pedras_quentes"
+    ],
+    "certificacoes": [
+      {
+        "nome": "Formação em Shiatsu",
+        "ano": 2018
+      },
+      {
+        "nome": "Aromaterapia clínica",
+        "ano": 2021
+      }
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "kaori.tanaka@hotelnebula.com",
+      "ramal": "402"
+    }
+  },
+  {
+    "_id": "PRF-005",
+    "nome": "Marcos Vieira",
+    "cargo": "Concierge",
+    "setor": "concierge",
+    "admissao": { "$date": "2018-11-20T15:00:00.000Z" },
+    "turno": "noite",
+    "idiomas": [
+      "pt",
+      "en",
+      "fr"
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "marcos.vieira@hotelnebula.com",
+      "ramal": "102"
+    }
+  },
+  {
+    "_id": "PRF-006",
+    "nome": "Renata Prado",
+    "cargo": "Gerente geral",
+    "setor": "gerencia",
+    "admissao": { "$date": "2017-02-06T15:00:00.000Z" },
+    "turno": "comercial",
+    "ativo": true,
+    "contato": {
+      "email": "renata.prado@hotelnebula.com",
+      "ramal": "500"
+    }
+  },
+  {
+    "_id": "PRF-007",
+    "nome": "Carlos Mendes",
+    "cargo": "Técnico de manutenção",
+    "setor": "manutencao",
+    "admissao": { "$date": "2020-07-07T15:00:00.000Z" },
+    "turno": "manha",
+    "especialidades": [
+      "hidraulica",
+      "eletrica",
+      "climatizacao"
+    ],
+    "ativo": true,
+    "contato": {
+      "email": "carlos.mendes@hotelnebula.com",
+      "ramal": "600"
+    }
+  },
+  {
+    "_id": "PRF-008",
+    "nome": "Paulo Lima",
+    "cargo": "Recepcionista",
+    "setor": "recepcao",
+    "admissao": { "$date": "2023-04-03T15:00:00.000Z" },
+    "desligamento": { "$date": "2026-06-30T15:00:00.000Z" },
+    "turno": "noite",
+    "ativo": false,
+    "contato": {
+      "email": "paulo.lima@hotelnebula.com"
+    }
+  }
+]

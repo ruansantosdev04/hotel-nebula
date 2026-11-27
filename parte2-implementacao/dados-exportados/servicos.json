@@ -1,0 +1,157 @@
+[
+  {
+    "_id": "SRV-001",
+    "nome": "Café da manhã no quarto",
+    "categoria": "alimentacao",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 65,
+      "unidade": "pessoa"
+    },
+    "detalhes": {
+      "horario": "06:30-11:00",
+      "opcoes_dieta": [
+        "sem_gluten",
+        "vegano",
+        "sem_lactose"
+      ]
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-002",
+    "nome": "Massagem relaxante (60 min)",
+    "categoria": "spa",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 220,
+      "unidade": "sessao"
+    },
+    "detalhes": {
+      "duracao_min": 60,
+      "requer_agendamento": true,
+      "setor_responsavel": "spa"
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-003",
+    "nome": "Lavanderia",
+    "categoria": "lavanderia",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 18,
+      "unidade": "peca"
+    },
+    "detalhes": {
+      "prazo_horas": 24,
+      "express_disponivel": true
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-004",
+    "nome": "Transfer aeroporto",
+    "categoria": "transporte",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 180,
+      "unidade": "trecho"
+    },
+    "detalhes": {
+      "veiculo": "Sedan executivo",
+      "capacidade": 4
+    },
+    "parceiro": {
+      "nome": "Vega Transportes",
+      "telefone": "+55 11 3000-1000"
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-005",
+    "nome": "Jantar romântico",
+    "categoria": "alimentacao",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 390,
+      "unidade": "casal"
+    },
+    "detalhes": {
+      "inclui": [
+        "entrada",
+        "prato principal",
+        "sobremesa",
+        "vinho"
+      ],
+      "local": "terraço"
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-006",
+    "nome": "Frigobar",
+    "categoria": "alimentacao",
+    "cobranca": {
+      "modelo": "por_item",
+      "preco": null,
+      "unidade": "item",
+      "itens": [
+        {
+          "item": "agua",
+          "preco": 8
+        },
+        {
+          "item": "refrigerante",
+          "preco": 10
+        },
+        {
+          "item": "chocolate",
+          "preco": 15
+        },
+        {
+          "item": "espumante",
+          "preco": 120
+        }
+      ]
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-007",
+    "nome": "Passeio de barco",
+    "categoria": "lazer",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 450,
+      "unidade": "pessoa"
+    },
+    "detalhes": {
+      "duracao_horas": 4,
+      "sazonal": true,
+      "meses_disponiveis": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    "parceiro": {
+      "nome": "Maré Alta Turismo",
+      "telefone": "+55 11 3000-2000"
+    },
+    "ativo": true
+  },
+  {
+    "_id": "SRV-008",
+    "nome": "Late checkout (até 16h)",
+    "categoria": "hospedagem",
+    "cobranca": {
+      "modelo": "preco_fixo",
+      "preco": 150,
+      "unidade": "unidade"
+    },
+    "ativo": true
+  }
+]

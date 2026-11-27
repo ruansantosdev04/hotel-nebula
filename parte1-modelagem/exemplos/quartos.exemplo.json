@@ -1,0 +1,77 @@
+[
+  {
+    "_id": "QRT-103",
+    "numero": "103",
+    "andar": 1,
+    "tipo": "standard",
+    "area_m2": 24,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 0
+    },
+    "camas": [
+      {
+        "tipo": "casal",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 300,
+    "caracteristicas": [
+      "vista_jardim",
+      "ar_condicionado",
+      "wifi",
+      "pet_friendly"
+    ],
+    "status": "disponivel",
+    "politica_pet": {
+      "portes_aceitos": [
+        "pequeno",
+        "medio"
+      ],
+      "taxa_diaria": 0,
+      "itens": [
+        "cama_pet",
+        "comedouro"
+      ]
+    },
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.6,
+      "total": 1
+    }
+  },
+  {
+    "_id": "QRT-301",
+    "numero": "301",
+    "andar": 3,
+    "tipo": "luxo",
+    "area_m2": 45,
+    "capacidade": {
+      "adultos": 2,
+      "criancas": 1
+    },
+    "camas": [
+      {
+        "tipo": "king",
+        "quantidade": 1
+      }
+    ],
+    "preco_diaria": 850,
+    "caracteristicas": [
+      "vista_mar",
+      "banheira",
+      "varanda",
+      "luxo",
+      "ar_condicionado",
+      "wifi",
+      "frigobar",
+      "cafeteira_expresso"
+    ],
+    "status": "disponivel",
+    "manutencoes_recentes": [],
+    "avaliacoes_resumo": {
+      "media": 4.8,
+      "total": 2
+    }
+  }
+]

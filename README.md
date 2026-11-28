@@ -72,3 +72,6 @@ mongosh "mongodb://localhost:27017" --file parte3-consultas/consultas.js
 - **Flexibilidade:** `$jsonSchema` valida só o núcleo; campos variáveis (pets, empresa, detalhes de pagamento) são livres.
 
 O detalhamento está em [`parte1-modelagem/README.md`](parte1-modelagem/README.md).
+
+<img width="1904" height="801" alt="image" src="https://github.com/user-attachments/assets/0e6e46e0-c1e4-437e-86cb-2956ffc3065d" />
+
